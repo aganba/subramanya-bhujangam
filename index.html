@@ -216,6 +216,18 @@ footer p { margin: 0 0 0.75rem; max-width: 38rem; }
   .masthead .lede { grid-column: 1 / -1; }
 }
 </style>
+<!-- Google Analytics: page views only, and no cookies (client_storage: 'none').
+     The URL is sent without its query string. -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-ZRF841CBS9"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-ZRF841CBS9', {
+    client_storage: 'none',
+    page_location: location.origin + location.pathname,
+  });
+</script>
 </head>
 <body>
 
